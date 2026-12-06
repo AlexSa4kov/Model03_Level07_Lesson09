@@ -17,7 +17,7 @@ public class PlayerRepository {
     private static final List<Player> storage = new CopyOnWriteArrayList<Player>() {{
         add(new Player(1L, "Ниус", "Приходящий Без Шума", Race.HOBBIT, Profession.ROGUE, new Date(1244497480000L), false, 33));
         add(new Player(2L, "Никрашш", "НайтВульф", Race.ORC, Profession.WARRIOR, new Date(1152424240000L), false, 58));
-        add(new Player(4L, "Эззэссэль", "шипящая", Race.DWARF, Profession.CLERIC, new Date(1243201400000L), true, 3));
+        add(new Player(4L, "Эззэсссэль", "Шипящая", Race.DWARF, Profession.CLERIC, new Date(1243201400000L), true, 3));
         add(new Player(5L, "Бэлан", "Тсе Раа", Race.DWARF, Profession.ROGUE, new Date(1241378440000L), true, 29));
         add(new Player(6L, "Элеонора", "Бабушка", Race.HUMAN, Profession.SORCERER, new Date(1214155000000L), true, 35));
         add(new Player(7L, "Эман", "Ухастый Летун", Race.ELF, Profession.SORCERER, new Date(1214772360000L), false, 56));
@@ -29,7 +29,7 @@ public class PlayerRepository {
         add(new Player(17L, "Фаэрвин", "Темный Идеолог", Race.HUMAN, Profession.NAZGUL, new Date(1216967280000L), false, 12));
         add(new Player(18L, "Харидин", "Бедуин", Race.TROLL, Profession.WARRIOR, new Date(1211454600000L), false, 47));
         add(new Player(19L, "Джур", "БоРец с жАжДой", Race.ORC, Profession.DRUID, new Date(1211860680000L), false, 23));
-        add(new Player(20L, "Грон", "оин обреченный на бой", Race.GIANT, Profession.PALADIN, new Date(1218401160000L), false, 58));
+        add(new Player(20L, "Грон", "Оин обреченный на бой", Race.GIANT, Profession.PALADIN, new Date(1218401160000L), false, 58));
         add(new Player(21L, "Морвиел", "Копье Калимы", Race.ELF, Profession.CLERIC, new Date(1244696560000L), false, 31));
         add(new Player(22L, "Ннуфис", "ДиамантоваЯ", Race.HUMAN, Profession.ROGUE, new Date(1214556360000L), false, 56));
         add(new Player(25L, "Ырх", "Троль гнет ель", Race.TROLL, Profession.WARRIOR, new Date(1244687920000L), true, 51));
@@ -43,14 +43,14 @@ public class PlayerRepository {
         add(new Player(34L, "Трениган", "Великий Волшебник", Race.ELF, Profession.SORCERER, new Date(1216020000000L), false, 42));
         add(new Player(35L, "Вуджер", "Печальный", Race.TROLL, Profession.NAZGUL, new Date(1210163720000L), false, 42));
         add(new Player(36L, "Камираж", "БAнкир", Race.DWARF, Profession.CLERIC, new Date(1216454000000L), true, 39));
-        add(new Player(41L, "Ларкин", "СвЯтой", Race.HOBBIT, Profession.CLERIC, new Date(1219740720000L), false, 46));
+        add(new Player(41L, "Ларкин", "Святой", Race.HOBBIT, Profession.CLERIC, new Date(1219740720000L), false, 46));
         add(new Player(42L, "Зандир", "Темновидец", Race.ELF, Profession.WARRIOR, new Date(1214850120000L), false, 23));
-        add(new Player(43L, "Балгор", "пещерный Урук", Race.ORC, Profession.NAZGUL, new Date(1211597960000L), false, 18));
-        add(new Player(44L, "Регарн", "юбитель ОЛивье", Race.GIANT, Profession.WARRIOR, new Date(1197692680000L), false, 53));
+        add(new Player(43L, "Балгор", "Пещерный Урук", Race.ORC, Profession.NAZGUL, new Date(1211597960000L), false, 18));
+        add(new Player(44L, "Регарн", "Любитель Оливье", Race.GIANT, Profession.WARRIOR, new Date(1197692680000L), false, 53));
         add(new Player(45L, "Анжелли", "Молодой Боец", Race.DWARF, Profession.WARRIOR, new Date(1247890000000L), false, 33));
         add(new Player(23L, "Джерис", "Имперский Воин", Race.ORC, Profession.WARRIOR, new Date(1216630320000L), false, 58));
         add(new Player(46L, "Жэкс", "Ярочкино Солнышко", Race.GIANT, Profession.WARRIOR, new Date(1214879560000L), false, 3));
-        add(new Player(47L, "Филуэль", "Химик и Карпускулярник.", Race.ELF, Profession.WARRIOR, new Date(1244445640000L), false, 30));
+        add(new Player(47L, "Филуэль", "Химик и карпускулярник.", Race.ELF, Profession.WARRIOR, new Date(1244445640000L), false, 30));
         add(new Player(48L, "Яра", "Прельстивая", Race.HUMAN, Profession.CLERIC, new Date(1241309300000L), false, 52));
         add(new Player(49L, "Иллинас", "Иероглиф", Race.HOBBIT, Profession.WARRIOR, new Date(1240834120000L), false, 47));
         add(new Player(50L, "Ардонг", "Вспышк A", Race.HUMAN, Profession.WARRIOR, new Date(1217537160000L), false, 21));
